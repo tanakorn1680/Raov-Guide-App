@@ -512,6 +512,13 @@
     "tanky",
     "cc"
    ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Bloodlust: heal 4% max HP to 180 (+13/Lv) (+5% bonus HP).",
+    "Undying Protector: true damage 125 (+25/Lv) to 150 (+30/Lv) (+0.5 bonus AD).",
+    "Cull: cooldown 16s to 16 (-1/Lv)s; damage 300 (+125/Lv) (+1.2 AD) to 300 (+150/Lv) (+1.5 AD)."
+   ],
    "strengths": [
     "Bloodlust ทำให้เทรดยืดเยื้อพลิกมาทางเขาได้ตอนเลือดน้อย",
     "Q ต่อ W เด้งลอยคือซีซีที่เชื่อถือได้โดยไม่ต้องใช้มือแม่นเป๊ะ",
@@ -724,12 +731,6 @@
    "tags": [
     "tanky",
     "mobile"
-   ],
-   "patchStatus": "Nerfed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Spin Slash attack speed 20% (+4%/level) to 15% (+3%/level).",
-    "Spin Slash base damage 300 (+60/level) (+1.1 AD) to 275 (+55/level) (+1.0 AD)."
    ],
    "strengths": [
     "Martial Soul + Dire Blow ให้เลเยอร์ความอึดในตัวสองชั้นแยกกัน",
@@ -1581,6 +1582,13 @@
     "burst",
     "mobile"
    ],
+   "patchStatus": "Reworked",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Whirlwind: removed +25% damage per target; new blade shadow deals 80 (+16/Lv) (+0.25 AD).",
+    "Sword Propel: first hit 100 (+20/Lv) (+0.3 AD) to 50 (+10/Lv) (+0.15 AD); grants three guaranteed-crit attacks of 20 (+4/Lv) (+0.3 AD).",
+    "Backstab: heals on each hit; ratio 35% to 20% vs heroes, 10% vs non-heroes."
+   ],
    "strengths": [
     "พาสซีฟ Assassin รีเซ็ตคูลดาวน์ทุกสกิลทันทีที่เก็บคิลหรือแอสซิสต์ แกงค์ต่อเนื่องได้ฟรีๆ",
     "Backstab ลดดาเมจที่รับ 60% เลยรับซีซีสวนกลับได้หนึ่งจังหวะ",
@@ -2184,6 +2192,11 @@
     "poke",
     "cc"
    ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Fallen Star: cooldown 12.5 (-0.5/Lv)s to 10 (-0.4/Lv)s."
+   ],
    "strengths": [
     "Arcane Body แปลงมานาเป็น HP ทำให้เบิร์สต์ ดิแรก ยากมาก",
     "ลูป W เข้า Q รีเซ็ตให้โพครัวๆ ไม่มีจบในเลน",
@@ -2324,6 +2337,12 @@
    "tags": [
     "heal",
     "cc"
+   ],
+   "patchStatus": "Nerfed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Bard: damage 150 to 300 (+1.0 AD) (+0.3 MP) down to 140 to 280 (+1.0 AD) (+0.25 MP).",
+    "Hated Parting: continuous damage 640 (+128/Lv) (+0.95 MP) to 540 (+108/Lv) (+1.0 MP)."
    ],
    "strengths": [
     "ครองทีมไฟท์จุดคอขวดเมื่อศัตรูจัดตำแหน่งใหม่ไม่ได้อย่างอิสระ",
@@ -2693,14 +2712,6 @@
     "heal",
     "cc"
    ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Greeting of Leaves base damage 350 (+70/level) (+0.8 MP) (+0.45 AD) to 450 (+90/level) (+1.05 MP) (+0.6 AD).",
-    "Touch damage 125 (+25/level) (+0.3 MP) to 150 (+30/level) (+0.35 MP).",
-    "Cooldown 8s (-0.2/level) to 8s (-0.3/level).",
-    "เธออยู่เทียร์ A ด้วยเรตชนะ 33.3% และเรตพิก 1.1% บนเซิร์ฟเวอร์ไทย พูลผู้เล่นน้อยแปลว่าพื้นโหดแต่คนเล่นเฉพาะทางดันเพดานได้สูงจริง"
-   ],
    "strengths": [
     "ระยะไกลทำให้เธออยู่นอกโซนโดนเก็บในเลนมังกร",
     "Lethal Barrage คือดาเมจพุ่งมหาศาลใส่เป้าที่โดนล็อกอยู่",
@@ -2838,13 +2849,6 @@
    "lanes": [],
    "damage": "PHYSICAL",
    "tags": [],
-   "patchStatus": "Nerfed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Dark Pulse base damage 325 (+65/level) (+0.65 MP) to 300 (+60/level) (+0.6 MP).",
-    "Essence Blitz base damage 36 (+18/level) (+0.07 MP) to 30 (+15/level) (+0.06 MP).",
-    "Essence Blitz cooldown 50s (-5/level) to 55s (-5/level)."
-   ],
    "strengths": [
     "Hand of Mastery ลากทั้งไฟต์มารวมในโซนเด้งจุดเดียวได้",
     "Essence Blitz ให้โล่ทุกครั้งที่ Devourer ตีโดน เลยรอดจากการโดนดำดิ่งเข้ามาล้วง",
@@ -2913,6 +2917,11 @@
    "tags": [
     "mobile",
     "burst"
+   ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Thief's Mark: base and explosion damage 90 (+18/Lv) (+0.65 AD) to 125 (+25/Lv) (+0.75 AD)."
    ],
    "strengths": [
     "Thief's Mask ลบแครี่ตัวบางได้ในรอบออโต้สี่ทีเดียว",
@@ -3254,6 +3263,12 @@
     "tanky",
     "cc"
    ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Blood Ritual: base damage 40 to 55 (+4/Lv); death explosion 160 to 225 (+16/Lv).",
+    "Earthquake: 150 (+30/Lv) (+0.5 MP) to 180 (+36/Lv) (+0.55 MP)."
+   ],
    "strengths": [
     "Devil's Chain กระชากแครี่ออกจากแบ็คไลน์ได้ทันที",
     "สแต็ก Devil's Chain ให้เลือดสูงสุดเพิ่มได้ถึง 2,500 ตลอดเกม",
@@ -3325,12 +3340,6 @@
    "tags": [
     "mobile",
     "burst"
-   ],
-   "patchStatus": "Adjusted",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Blood of the Dragon true damage 40 (+0.25 AD) to 45 (+0.23 AD).",
-    "Shuriken Toss base damage 105 (+21/level) (+0.2 AD) to 110 (+22/level) (+0.18 AD)."
    ],
    "strengths": [
     "Blood of the Dragon เด้งใส่หลายตัวพร้อมกัน สแต็กทรูดาเมจใส่ได้ทั้งกลุ่มในทีเดียว",
@@ -4040,13 +4049,6 @@
    "tags": [
     "burst",
     "mobile"
-   ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Umbra Dream cooldown 6s (-0.4/level) to 5s (-0.2/level).",
-    "Triangle Maze path damage 75 (+15/level) (+0.15 MP) to 100 (+20/level) (+0.2 MP).",
-    "Triangle damage 400 (+40/level) (+0.6 MP) to 400 (+80/level) (+0.8 MP)."
    ],
    "strengths": [
     "ล็อก 3 วินาทีของ Umbra Dream ติดแครี่ทุกตัว ต่อให้มีแดช (dash) ก็หนีไม่พ้น",
@@ -6361,6 +6363,13 @@
     "tanky",
     "cc"
    ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Jungle Strike: cooldown 8s to 8 (-0.3/Lv)s.",
+    "Jungle Strike: dash 20 (+20/Lv) (+0.4 AD) to 75 (+15/Lv) (+0.5 AD); swing 50 (+50/Lv) (+1.0 AD) to 150 (+30/Lv) (+1.0 AD).",
+    "Mark of the Hunter: base 60 (+30/Lv) (+0.13 AD) to 50 (+25/Lv) (+0.2 AD); explosion 330 (+165/Lv) (+1.0 AD) to 300 (+150/Lv) (+1.2 AD)."
+   ],
    "strengths": [
     "บัฟตามภูมิประเทศของ Battle Instinct ลงโทษนักสู้กลางสนามโล่งที่สู้มันไม่ได้",
     "Retaliate สองชาร์จทำให้เขาแทบฆ่าไม่ตายเมื่อเจออัสซาซินที่พึ่งสกิลเยอะ",
@@ -6713,11 +6722,6 @@
    "damage": "MAGIC",
    "tags": [
     "heal"
-   ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Living Water passive now restores extra HP equal to 4% of bonus HP."
    ],
    "strengths": [
     "Living Water ให้การยืนระยะฟรีทุกครั้งที่ใช้สกิล ไม่ต้องซื้อไอเทมฮีลเลย",
@@ -7267,11 +7271,6 @@
    "tags": [
     "poke",
     "cc"
-   ],
-   "patchStatus": "Nerfed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Shadow Devourer enhanced attack damage 200 to 396 (+0.3 bonus AD) lowered to 182 to 364 (+0.28 bonus AD)."
    ],
    "tier": "C",
    "proPickRate": 1.2,
@@ -8511,12 +8510,6 @@
    "tags": [
     "tanky",
     "heal"
-   ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Divine Protection base shield 350 (+110/level) (+0.4 MP) (+0.04 max HP) to 500 (+100/level) (+0.5 MP) (+0.05 max HP).",
-    "Divine Protection base damage 450 (+110/level) to 500 (+100/level), same ratio increases."
    ],
    "strengths": [
     "Q กับ R เป็นโล่สองชั้นอิสระ ศัตรูตีแตกทั้งคู่ไม่ได้",
