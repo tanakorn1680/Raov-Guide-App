@@ -2746,7 +2746,7 @@
      "desc": "6.8s"
     }
    ],
-   "tier": "A",
+   "tier": "S",
    "proPickRate": 0.7,
    "proBanRate": 0.0
   },
@@ -3025,7 +3025,7 @@
      "desc": "Florentino พุ่งโจมตีพร้อมกับติดสัญลักษณ์ Duel ให้เป้าหมายเป็นเวลา 55 ระหว่างนั้นเป้าหมายดังกล่าวจะถูกลดเกราะลง 15% และจะโดนความเสียหายแรงขึ้น 20% ส่วน Florentino จะได้รับความเสียหายเบาลง 50% และป้องกันสถานะจากคนอื่นที่ไม่ได้ติดสัญลักษณ์ หากเป้าหมายตายระหว่างติด Duel Florentino จะสร้างความเสียหายกายภาพเพิ่มขึ้น 20 จนจบเกม (สูงสุด 10 ครั้ง)"
     }
    ],
-   "tier": "S",
+   "tier": "S+",
    "proWinRate": 43.1,
    "proPickRate": 9.9,
    "proBanRate": 33.3
@@ -3579,7 +3579,7 @@
      "desc": "Iggy ชาร์จพลังและยิงระเบิดออกไป และสร้างความเสียหายเป็นวงกว้างที่สุด"
     }
    ],
-   "tier": "A",
+   "tier": "S",
    "proWinRate": 53.8,
    "proPickRate": 20.0,
    "proBanRate": 8.0
@@ -4291,7 +4291,7 @@
      "desc": "Krixi เพิ่มความเร็วขึ้น 15% พร้อมกับเรียกฝนดาวตกกระหน่ำโจมตีศัตรูใกล้เคียงเป็นเวลา 5 วินาที สร้างความเสียหายเวท โดยศัตรูแต่ละตัวจะโดนโจมตีได้สูงสุด 4 ครั้ง"
     }
    ],
-   "tier": "A",
+   "tier": "S",
    "proPickRate": 0.3,
    "proBanRate": 0.0
   },
@@ -6047,7 +6047,7 @@
    "patchVersion": "1.64",
    "patchChanges": [
     "Toxic Mutation mark explosion: 210 (+15/Lv) (+0.4MP) to 180 (+13/Lv) (+0.3MP).",
-    "Toxic Mutation damage over time: 16 (+1/Lv) (+0.03MP) to 12 (+1/Lv) (+0.025MP)."
+    "Toxic Mutation mark damage over time: 16 (+1/Lv) (+0.03MP) to 12 (+1/Lv) (+0.025MP)."
    ],
    "strengths": [
     "การรีเซ็ตเต็มของ Plague Tentacle ให้โรเตชันคิทสองรอบต่อไฟต์",
@@ -6416,7 +6416,7 @@
    "patchStatus": "Buffed",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Sacred Ground: allies in range now gain a shield of 300 (+150/Lv) (+0.45MP) for 8 seconds."
+    "Sacred Ground: allies in range gain a 300 (+150/Lv) (+0.45MP) shield for 8 seconds (new effect)."
    ],
    "strengths": [
     "บีคอนวาร์ปของ Sacred Ground เปิดเพลย์ข้ามแมพที่ซัพตัวอื่นทำไม่ได้",
@@ -7851,7 +7851,7 @@
    "patchStatus": "Buffed",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Pocket Glaive: marks now decay one at a time, one stack every 1 second."
+    "Pocket Glaive: marks now decay one stack every 1 second instead of all at once."
    ],
    "strengths": [
     "โปรคเหลืองของ Pocket Glaive ให้วาลไฮน์มีสตัน 1 วินาที ที่มาร์คแมนส่วนใหญ่ไม่มี",
@@ -8405,7 +8405,7 @@
      "desc": "Wonder Woman ฟาดแส้ Lasso of Truth ใส่ฮีโร่ศัตรู หากพลังชีวิตเป้าหมายสูงกว่า 50% เธอจะดึงตัวเองเข้าหาเป้าหมาย สร้างความเสียหายกายภาพแต่ถ้าหากพลังชีวิตเป้าหมายน้อยกว่า 50% เธอจะดึงเป้าหมายเข้ามาแทน สร้างความเสียหายกายภาพ(หากสกิลนี้โดนฮีโร่ศัตรู คูลดาวน์จะลดลง 3 วิ)"
     }
    ],
-   "tier": "S+",
+   "tier": "S",
    "proPickRate": 0.9,
    "proBanRate": 0.0
   },
@@ -9270,7 +9270,7 @@
      "desc": "Zip กลิ้งไปยังทิศที่กำหนด เป็นเวลา 6 วิ ระหว่างนั้น Zip จะป้องกันสถานะ พร้อมสร้างความเสียหายเวทและทำให้ศัตรูที่ถูกกลิ้งผ่านลอยขึ้น 1 วิ ศัตรูที่อยู่สุดทางจะวิ่งช้าลง {2}% เป็นเวลา 3 วิ (หากกลิ้งไปชนสิ่งกีดขวาง Zip จะเด้งไปทางอื่น และความเร็วเพิ่มขึ้น) สามารถกดใช้อีกครั้งเพื่อยกเลิกสกิล และสกิลจะนับคูลดาวน์ตามระยะเวลาที่ใช้ไป"
     }
    ],
-   "tier": "A",
+   "tier": "S",
    "proPickRate": 0.9,
    "proBanRate": 0.2
   },
