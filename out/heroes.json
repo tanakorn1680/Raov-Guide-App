@@ -440,11 +440,6 @@
     "cc",
     "heal"
    ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Dragon's Blessing bonus damage: 60 (+10/Lv) (+0.45 Bonus AD) to 90 (+10/Lv) (+0.5 Bonus AD)."
-   ],
    "strengths": [
     "Dragon Claw เข้าถึงมุมที่ศัตรูไม่มีทางปักวอร์ดไว้ได้",
     "สแตกที่ 4 ของ Dragon Blessing การันตีคริเต็มๆ ไม่ต้องพึ่งดวง",
@@ -1016,6 +1011,12 @@
     "tanky",
     "cc"
    ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Wild Charge can now hit enemies through walls.",
+    "Wild Stomp damage 50 (+10/Lv) (+0.4 AD) to 60 (+12/Lv) (+0.45 AD), +0.15 Physical Defense unchanged."
+   ],
    "strengths": [
     "Wild Prison ฝัง AoE นาน 3 วินาที เป็นฮาร์ดซีซีที่ยาวสุดในเกม",
     "Hulking แสตกเกราะเสริมให้อัตโนมัติที่ 5 ช่วงเลเวล ไม่ต้องเสียโกลด์เลยสักบาท",
@@ -1579,6 +1580,12 @@
    "tags": [
     "burst",
     "mobile"
+   ],
+   "patchStatus": "Nerfed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Sword Propel enhanced attack 20 (+4/Lv) (+0.3 AD) to 15 (+3/Lv) (+0.15 AD).",
+    "Backstab base damage 350 (+175/Lv) (+1.15 AD) to 320 (+160/Lv) (+1.05 AD)."
    ],
    "strengths": [
     "พาสซีฟ Assassin รีเซ็ตคูลดาวน์ทุกสกิลทันทีที่เก็บคิลหรือแอสซิสต์ แกงค์ต่อเนื่องได้ฟรีๆ",
@@ -3597,12 +3604,6 @@
     "poke",
     "cc"
    ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Sacred Flame healing: 90 (+6/Lv) (+0.14MP) to 95 (+7/Lv) (+0.15MP).",
-    "Fire Crash damage: 425 (+50/Lv) (+0.6MP) to 425 (+85/Lv) (+0.70MP)."
-   ],
    "strengths": [
     "การฮีลตัวเองของ Sacred Flame ให้อิกนิสเทรดซ้ำๆ ได้โดยไม่ต้องกลับฐาน",
     "Holy Embers ปล่อยทรูดาเมจใส่เป้าที่โดนมาร์ก มองข้ามต้านเวทไปเลย",
@@ -4733,6 +4734,13 @@
     "tanky",
     "burst"
    ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Red Stallion cooldown 11 (-0.6/Lv)s to 10 (-0.4/Lv)s.",
+    "Conqueror cooldown 42 (-6/Lv)s to 40 (-5/Lv)s.",
+    "Conqueror base healing 130 (+65/Lv) (+0.35 AD) to 150 (+75/Lv) (+0.45 AD)."
+   ],
    "strengths": [
     "ท่าเด้งจากชาร์จที่สามของ Red Stallion เปิดเกมได้ชัวร์ ไม่ต้องเซ็ตอัปอะไรเลย",
     "พาสซีฟ Tyrant ทำให้สโลว์ 2 วินาทีของ Impale แทบจะติดตลอดในไฟท์ยาวๆ",
@@ -5101,6 +5109,11 @@
    "tags": [
     "poke",
     "heal"
+   ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Voodoo DoT 27 (+1/Lv) (+0.06 MP) to 28 (+2/Lv) (+0.05 MP)."
    ],
    "strengths": [
     "มาร์ก Voodoo บวก Gas Attack ฮีลเพื่อนและทำดาเมจใส่ศัตรูได้ในการปล่อยครั้งเดียว",
@@ -5529,6 +5542,11 @@
    "tags": [
     "burst",
     "mobile"
+   ],
+   "patchStatus": "Nerfed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Judgment's Blade base damage 220 (+50/Lv) (+1.0 Bonus AD) to 200 (+50/Lv) (+0.85 Bonus AD)."
    ],
    "strengths": [
     "Dread Judge เด้งศัตรูทุกๆ ออโต้ครั้งที่ 4 โดยไม่เสียสกิลเลย",
@@ -6043,12 +6061,6 @@
     "poke",
     "cc"
    ],
-   "patchStatus": "Nerfed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Toxic Mutation mark explosion: 210 (+15/Lv) (+0.4MP) to 180 (+13/Lv) (+0.3MP).",
-    "Toxic Mutation mark damage over time: 16 (+1/Lv) (+0.03MP) to 12 (+1/Lv) (+0.025MP)."
-   ],
    "strengths": [
     "การรีเซ็ตเต็มของ Plague Tentacle ให้โรเตชันคิทสองรอบต่อไฟต์",
     "สตันของ Putrid Virus แบบบัฟคือซีซีที่สร้างเองได้ดีที่สุดในมิดเลน",
@@ -6412,11 +6424,6 @@
    "tags": [
     "heal",
     "cc"
-   ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Sacred Ground: allies in range gain a 300 (+150/Lv) (+0.45MP) shield for 8 seconds (new effect)."
    ],
    "strengths": [
     "บีคอนวาร์ปของ Sacred Ground เปิดเพลย์ข้ามแมพที่ซัพตัวอื่นทำไม่ได้",
@@ -6844,6 +6851,12 @@
    "damage": "PHYSICAL",
    "tags": [
     "tanky"
+   ],
+   "patchStatus": "Buffed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Swagger damage 200 (+40/Lv) (+1.0 AD) (+7% Max HP) to 210 (+42/Lv) (+1.0 AD) (+7.5% Max HP).",
+    "Swagger now grants 20% (+4%/Lv) Movement Speed for 5s, decaying after 3s."
    ],
    "strengths": [
     "Fury Strikes ต่อ Wild Beast Fury ลงคอมโบสตัน-เด้งแบบเกือบการันตี",
@@ -7848,11 +7861,6 @@
    "tags": [
     "poke"
    ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Pocket Glaive: marks now decay one stack every 1 second instead of all at once."
-   ],
    "strengths": [
     "โปรคเหลืองของ Pocket Glaive ให้วาลไฮน์มีสตัน 1 วินาที ที่มาร์คแมนส่วนใหญ่ไม่มี",
     "ดาเมจเวทล้วนลงโทษทีมที่เน้นสแตกดีเฟนส์กายภาพ",
@@ -8639,6 +8647,14 @@
     "tanky",
     "cc"
    ],
+   "patchStatus": "Reworked",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Splash Ink base damage 300 (+60/Lv) (+1.15 AD) to 275 (+55/Lv) (+1.0 AD); enhanced attack 250 (+50/Lv) (+0.5 AD) to 200 (+40/Lv) (+0.4 AD).",
+    "Coiling Dragon and Crushing Mountain can pass some thicker walls; ultimate dash distance increased.",
+    "Ultimate second cast loses its built-in knock-up; adds 100 (+50/Lv) Burst decay per second.",
+    "New 3-level Enhanced State: Lv. 3 grants 30% Physical Penetration and an ultimate knock-up and pull."
+   ],
    "strengths": [
     "การยืนระยะจาก Flash of Inspiration ทำให้ชนะการเทรดยาวๆ ได้โดยไม่ต้องมีไอเทมดูดเลือดเลย",
     "ช่วงพุ่งของ Coiling Dragon ที่จับเป้าไม่ได้ ใช้หลบซีซีแบบเจาะเป้ากลางคอมโบได้",
@@ -8709,13 +8725,6 @@
    "tags": [
     "mobile",
     "burst"
-   ],
-   "patchStatus": "Buffed",
-   "patchVersion": "1.64",
-   "patchChanges": [
-    "Lunar Phase shield: 200 (+100/Lv) (+1.4AD) to 280 (+140/Lv) (+1.8AD).",
-    "Advancing Moon damage: 130 (+20/Lv) (+0.68AD) to 140 (+28/Lv) (+0.75AD).",
-    "Spinning Sickle cooldown: 12s to 12 (-0.4/Lv)s."
    ],
    "strengths": [
     "Lunar Phase ระเบิดที่ 200% AD พร้อมสโลว์ 80% ไม่มีคูลดาวน์เพิ่ม",
@@ -8928,6 +8937,12 @@
    "tags": [
     "tanky",
     "burst"
+   ],
+   "patchStatus": "Nerfed",
+   "patchVersion": "1.64",
+   "patchChanges": [
+    "Dragon's Wrath additional true damage 3% to 2.5% Max HP.",
+    "Skill transitions after the ultimate smoothed; failed-cast combo bug fixed."
    ],
    "strengths": [
     "การสแตก Dragoon ดันเพดานสโนว์บอลได้สูงกว่าวอริเออร์เลนสเลเยอร์ตัวอื่นแทบทั้งหมด",
