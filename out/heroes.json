@@ -1014,8 +1014,8 @@
    "patchStatus": "Buffed",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Wild Charge can now hit enemies through walls.",
-    "Wild Stomp damage 50 (+10/Lv) (+0.4 AD) to 60 (+12/Lv) (+0.45 AD), +0.15 Physical Defense unchanged."
+    "Wild Charge can now attack enemies through walls.",
+    "Wild Stomp base damage 50 (+10/Lv) (+0.4 AD) to 60 (+12/Lv) (+0.45 AD)."
    ],
    "strengths": [
     "Wild Prison ฝัง AoE นาน 3 วินาที เป็นฮาร์ดซีซีที่ยาวสุดในเกม",
@@ -2753,7 +2753,7 @@
      "desc": "6.8s"
     }
    ],
-   "tier": "S",
+   "tier": "A",
    "proPickRate": 0.7,
    "proBanRate": 0.0
   },
@@ -3032,7 +3032,7 @@
      "desc": "Florentino พุ่งโจมตีพร้อมกับติดสัญลักษณ์ Duel ให้เป้าหมายเป็นเวลา 55 ระหว่างนั้นเป้าหมายดังกล่าวจะถูกลดเกราะลง 15% และจะโดนความเสียหายแรงขึ้น 20% ส่วน Florentino จะได้รับความเสียหายเบาลง 50% และป้องกันสถานะจากคนอื่นที่ไม่ได้ติดสัญลักษณ์ หากเป้าหมายตายระหว่างติด Duel Florentino จะสร้างความเสียหายกายภาพเพิ่มขึ้น 20 จนจบเกม (สูงสุด 10 ครั้ง)"
     }
    ],
-   "tier": "S+",
+   "tier": "S",
    "proWinRate": 43.1,
    "proPickRate": 9.9,
    "proBanRate": 33.3
@@ -3586,7 +3586,7 @@
      "desc": "Iggy ชาร์จพลังและยิงระเบิดออกไป และสร้างความเสียหายเป็นวงกว้างที่สุด"
     }
    ],
-   "tier": "S",
+   "tier": "A",
    "proWinRate": 53.8,
    "proPickRate": 20.0,
    "proBanRate": 8.0
@@ -4292,7 +4292,7 @@
      "desc": "Krixi เพิ่มความเร็วขึ้น 15% พร้อมกับเรียกฝนดาวตกกระหน่ำโจมตีศัตรูใกล้เคียงเป็นเวลา 5 วินาที สร้างความเสียหายเวท โดยศัตรูแต่ละตัวจะโดนโจมตีได้สูงสุด 4 ครั้ง"
     }
    ],
-   "tier": "S",
+   "tier": "A",
    "proPickRate": 0.3,
    "proBanRate": 0.0
   },
@@ -4737,8 +4737,8 @@
    "patchStatus": "Buffed",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Red Stallion cooldown 11 (-0.6/Lv)s to 10 (-0.4/Lv)s.",
-    "Conqueror cooldown 42 (-6/Lv)s to 40 (-5/Lv)s.",
+    "Red Stallion cooldown 11 (-0.6/Lv) to 10 (-0.4/Lv) seconds.",
+    "Conqueror cooldown 42 (-6/Lv) to 40 (-5/Lv) seconds.",
     "Conqueror base healing 130 (+65/Lv) (+0.35 AD) to 150 (+75/Lv) (+0.45 AD)."
    ],
    "strengths": [
@@ -5113,7 +5113,7 @@
    "patchStatus": "Buffed",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Voodoo DoT 27 (+1/Lv) (+0.06 MP) to 28 (+2/Lv) (+0.05 MP)."
+    "Voodoo damage over time 27 (+1/Lv) (+0.06 MP) to 28 (+2/Lv) (+0.05 MP)."
    ],
    "strengths": [
     "มาร์ก Voodoo บวก Gas Attack ฮีลเพื่อนและทำดาเมจใส่ศัตรูได้ในการปล่อยครั้งเดียว",
@@ -6855,8 +6855,8 @@
    "patchStatus": "Buffed",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Swagger damage 200 (+40/Lv) (+1.0 AD) (+7% Max HP) to 210 (+42/Lv) (+1.0 AD) (+7.5% Max HP).",
-    "Swagger now grants 20% (+4%/Lv) Movement Speed for 5s, decaying after 3s."
+    "Swagger base damage 200 (+40/Lv) (+1.0 AD) (+7% Max HP) to 210 (+42/Lv) (+1.0 AD) (+7.5% Max HP).",
+    "Movement speed effect reworked: 20% (+4%/Lv) for 5 seconds, decaying after 3 seconds."
    ],
    "strengths": [
     "Fury Strikes ต่อ Wild Beast Fury ลงคอมโบสตัน-เด้งแบบเกือบการันตี",
@@ -8413,7 +8413,7 @@
      "desc": "Wonder Woman ฟาดแส้ Lasso of Truth ใส่ฮีโร่ศัตรู หากพลังชีวิตเป้าหมายสูงกว่า 50% เธอจะดึงตัวเองเข้าหาเป้าหมาย สร้างความเสียหายกายภาพแต่ถ้าหากพลังชีวิตเป้าหมายน้อยกว่า 50% เธอจะดึงเป้าหมายเข้ามาแทน สร้างความเสียหายกายภาพ(หากสกิลนี้โดนฮีโร่ศัตรู คูลดาวน์จะลดลง 3 วิ)"
     }
    ],
-   "tier": "S",
+   "tier": "S+",
    "proPickRate": 0.9,
    "proBanRate": 0.0
   },
@@ -8650,10 +8650,10 @@
    "patchStatus": "Reworked",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Splash Ink base damage 300 (+60/Lv) (+1.15 AD) to 275 (+55/Lv) (+1.0 AD); enhanced attack 250 (+50/Lv) (+0.5 AD) to 200 (+40/Lv) (+0.4 AD).",
-    "Coiling Dragon and Crushing Mountain can pass some thicker walls; ultimate dash distance increased.",
-    "Ultimate second cast loses its built-in knock-up; adds 100 (+50/Lv) Burst decay per second.",
-    "New 3-level Enhanced State: Lv. 3 grants 30% Physical Penetration and an ultimate knock-up and pull."
+    "Splash Ink base damage 300 (+60/Lv) (+1.15 AD) to 275 (+55/Lv) (+1.0 AD); enhanced attack 250 to 200.",
+    "Crushing Mountain second cast dashes farther but no longer knocks up.",
+    "Enhanced State Lv. 2 extends the state 2.5 s per hero hit; second cast reusable every 8 s.",
+    "Enhanced State Lv. 3 grants 30% Physical Penetration; ultimate knocks up and pulls enemies together."
    ],
    "strengths": [
     "การยืนระยะจาก Flash of Inspiration ทำให้ชนะการเทรดยาวๆ ได้โดยไม่ต้องมีไอเทมดูดเลือดเลย",
@@ -8941,8 +8941,8 @@
    "patchStatus": "Nerfed",
    "patchVersion": "1.64",
    "patchChanges": [
-    "Dragon's Wrath additional true damage 3% to 2.5% Max HP.",
-    "Skill transitions after the ultimate smoothed; failed-cast combo bug fixed."
+    "Dragon's Wrath bonus true damage 3% to 2.5% of Max HP.",
+    "Fixed skill transitions after the ultimate and skills failing to cast in combos."
    ],
    "strengths": [
     "การสแตก Dragoon ดันเพดานสโนว์บอลได้สูงกว่าวอริเออร์เลนสเลเยอร์ตัวอื่นแทบทั้งหมด",
@@ -9285,7 +9285,7 @@
      "desc": "Zip กลิ้งไปยังทิศที่กำหนด เป็นเวลา 6 วิ ระหว่างนั้น Zip จะป้องกันสถานะ พร้อมสร้างความเสียหายเวทและทำให้ศัตรูที่ถูกกลิ้งผ่านลอยขึ้น 1 วิ ศัตรูที่อยู่สุดทางจะวิ่งช้าลง {2}% เป็นเวลา 3 วิ (หากกลิ้งไปชนสิ่งกีดขวาง Zip จะเด้งไปทางอื่น และความเร็วเพิ่มขึ้น) สามารถกดใช้อีกครั้งเพื่อยกเลิกสกิล และสกิลจะนับคูลดาวน์ตามระยะเวลาที่ใช้ไป"
     }
    ],
-   "tier": "S",
+   "tier": "A",
    "proPickRate": 0.9,
    "proBanRate": 0.2
   },
